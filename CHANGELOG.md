@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.2](https://github.com/kzmshx/frontmatter-mcp/compare/v0.7.1...v0.7.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** Bump the "weekly" group with 2 updates across multiple ecosystems ([#82](https://github.com/kzmshx/frontmatter-mcp/issues/82)) ([905cf03](https://github.com/kzmshx/frontmatter-mcp/commit/905cf034e401faf110aa6209cd17f856de9805cc))
+
 ## [0.7.1](https://github.com/kzmshx/frontmatter-mcp/compare/v0.7.0...v0.7.1) (2026-11-22)
 
 
